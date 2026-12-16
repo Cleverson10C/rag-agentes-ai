@@ -1,10 +1,18 @@
-# RAG_Agentes_AI
+# 🤖 Assistente de IA para Documentos
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-235055?style=for-the-badge&logo=langchain&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-14675A?style=for-the-badge)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-7251A2?style=for-the-badge)
+![Streamlit](https://img.shields.io/badge/Streamlit-C73535?style=for-the-badge&logo=streamlit&logoColor=white)
+
+## 📋 Sobre o projeto
 
 Sistema de perguntas e respostas utilizando **RAG (Retrieval-Augmented Generation)**, Python, LangChain, OpenAI e ChromaDB.
 
 O projeto permite fazer perguntas em linguagem natural e obter respostas baseadas nos documentos armazenados em uma base de conhecimento vetorial.
 
-## Objetivo
+## 🎯 Objetivo
 
 O objetivo do projeto é criar um assistente inteligente capaz de:
 
@@ -14,7 +22,7 @@ O objetivo do projeto é criar um assistente inteligente capaz de:
 - Evitar respostas sem relação com a base de conhecimento;
 - Servir como base para futuras integrações com agentes e WhatsApp.
 
-## Tecnologias utilizadas
+## 🛠️ Tecnologias
 
 - **Python** — linguagem principal;
 - **LangChain** — integração e organização do fluxo de IA;
@@ -52,7 +60,7 @@ Resposta em português
 
 O modelo recebe a pergunta junto com os documentos encontrados. Dessa forma, ele consegue responder com base no conteúdo disponível na base de conhecimento.
 
-## Estrutura do projeto
+## 🗂️ Estrutura do projeto
 
 ```text
 RAG_Agentes_AI/
@@ -66,14 +74,14 @@ RAG_Agentes_AI/
 └── README.md           # Documentação
 ```
 
-## Pré-requisitos
+## 📦 Pré-requisitos
 
 - Python 3.10 ou superior;
 - Uma chave de API da OpenAI;
 - Git, caso deseje clonar o repositório;
 - Uma base vetorial criada na pasta `db`.
 
-## Instalação
+## ⚙️ Instalação
 
 Clone o repositório:
 
@@ -140,7 +148,7 @@ git rm --cached .env
 git commit -m "Remove arquivo .env do versionamento"
 ```
 
-## Executando o projeto
+## 🚀 Como executar
 
 Com o ambiente virtual ativado, você pode iniciar a interface de conversa:
 
@@ -248,7 +256,7 @@ Essa etapa ainda pode ser automatizada em um módulo específico de carregamento
 - Possibilita integração com aplicações web e mensageria;
 - Serve como base para criação de agentes especializados.
 
-## Limitações atuais
+## 📌 Limitações atuais
 
 O projeto mantém algumas limitações:
 
@@ -259,7 +267,7 @@ O projeto mantém algumas limitações:
 - O sistema ainda não possui avaliação automática das respostas;
 - O projeto ainda não possui testes automatizados completos.
 
-## Próximos passos
+## 🔮 Próximos passos
 
 As principais melhorias planejadas são:
 
@@ -301,7 +309,7 @@ Resposta enviada ao WhatsApp
 
 Essa integração permitirá transformar o projeto em um assistente acessível diretamente por mensagens.
 
-## Segurança
+## 🔐 Segurança
 
 Algumas práticas importantes:
 
@@ -356,11 +364,17 @@ git push origin minha-melhoria
 
 7. Abra um Pull Request.
 
-## Licença
+## 📄 Licença
 
 Este projeto pode ser distribuído sob a licença MIT. Caso essa licença seja escolhida, adicione um arquivo chamado `LICENSE` ao repositório.
 
-## Autor
+## 👨‍💻 Desenvolvedor
+
+**Cleverson dos Passos**
+
+[![GitHub](https://img.shields.io/badge/GitHub-Cleverson10C-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Cleverson10C)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-www.cleversondev.com.br-0F766E?style=for-the-badge)](https://www.cleversondev.com.br/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Cleverson%20dos%20Passos-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/cleverson-dos-passos/)
 
 Desenvolvido por **Cleverson** como projeto prático de estudos e desenvolvimento em:
 
