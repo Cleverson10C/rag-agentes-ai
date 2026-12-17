@@ -1,4 +1,4 @@
-# 🤖 Assistente de IA para Documentos
+# 🤖 Assistente de IA para WhatsApp 
 
 <p align="center">
   <a href="docs/images/rag-whatsapp-atendimento.webp"><img src="docs/images/rag-whatsapp-atendimento.webp" alt="Ilustração de um agente respondendo sobre horário de atendimento no WhatsApp" width="47%"></a>
