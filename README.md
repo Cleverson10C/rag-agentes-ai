@@ -15,9 +15,16 @@
 
 ## 📋 Sobre o projeto
 
-Sistema de perguntas e respostas utilizando **RAG (Retrieval-Augmented Generation)**, Python, LangChain, OpenAI e ChromaDB.
+O **Assistente de IA para Documentos** responde em português a perguntas sobre informações que já estão registradas em PDFs, como manuais de atendimento e regras de uma empresa.
 
-O projeto permite fazer perguntas em linguagem natural e obter respostas baseadas nos documentos armazenados em uma base de conhecimento vetorial.
+### Como funciona na prática
+
+1. Coloque os PDFs na base do projeto e execute a indexação. Os documentos são divididos em trechos para que a busca encontre passagens relevantes.
+2. Envie uma pergunta no chat. O assistente recupera trechos relacionados, considera o histórico da conversa e gera a resposta com esse contexto.
+
+### Como o projeto é construído
+
+O Streamlit exibe o chat. O LangChain organiza o fluxo de recuperação e resposta, o ChromaDB armazena os vetores e a OpenAI fornece os modelos. As imagens no topo ilustram como uma integração com WhatsApp poderia funcionar.
 
 ## 🎯 Objetivo
 
