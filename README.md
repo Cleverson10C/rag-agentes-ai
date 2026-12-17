@@ -1,5 +1,12 @@
 # 🤖 Assistente de IA para Documentos
 
+<p align="center">
+  <a href="docs/images/rag-whatsapp-atendimento.webp"><img src="docs/images/rag-whatsapp-atendimento.webp" alt="Ilustração de um agente respondendo sobre horário de atendimento no WhatsApp" width="47%"></a>
+  <a href="docs/images/rag-whatsapp-trocas.webp"><img src="docs/images/rag-whatsapp-trocas.webp" alt="Ilustração de um agente explicando como iniciar uma troca no WhatsApp" width="47%"></a>
+</p>
+
+*Ilustrações de uma possível integração com o WhatsApp.*
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-235055?style=for-the-badge&logo=langchain&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-14675A?style=for-the-badge)
